@@ -248,3 +248,10 @@ Local audit reports and generated artifacts are not included in the public sourc
 The Django application passes its current system checks and 63-test regression suite. The project includes multiple analytical modules, source-processing workflows, performance improvements, and independent modelling audit evidence.
 
 The next development priorities are reproducible environment setup, browser-based verification, security and deployment readiness, and a clear demonstration of the business value and limitations of the analyses.
+
+---
+👨‍💻 Author
+
+Colucci-HACKERY (Laone Akanyang)
+
+GitHub: @colucci-hackery
